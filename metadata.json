@@ -1,0 +1,6 @@
+{
+  "name": "Cahier — Gestion des devoirs",
+  "description": "Application mobile de gestion des tâches et organisation des devoirs d'une étudiante avec stockage local, mode clair/sombre, React et architecture Kotlin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
